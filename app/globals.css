@@ -124,17 +124,21 @@ section { padding: clamp(60px, 8vw, 110px) 0; }
 .light-beam-button__border {
   position: absolute;
   inset: 0;
-  z-index: -10;
+  z-index: 0;
   border-radius: 999px;
   padding: 1px;
   background: var(--beam-gradient);
-  animation: border-spin 2s linear infinite;
+  animation: border-spin 2.6s linear infinite;
+  pointer-events: none;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
 }
 
 .light-beam-button__inner {
   position: absolute;
   inset: 1px;
-  z-index: -10;
+  z-index: 1;
   border-radius: 999px;
   background: var(--card);
   transition: background 0.25s;
@@ -147,11 +151,12 @@ section { padding: clamp(60px, 8vw, 110px) 0; }
 .light-beam-button__shine {
   position: absolute;
   inset: 0;
-  z-index: -10;
+  z-index: 1;
   border-radius: 999px;
   background: radial-gradient(circle at 50% 0%, rgba(216, 254, 0, 0.12) 0%, transparent 60%);
   opacity: 0;
   transition: opacity 0.5s;
+  pointer-events: none;
 }
 
 .light-beam-button:hover .light-beam-button__shine {

@@ -36,7 +36,7 @@ export default function Contact() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', alignItems: 'center' }}>
             {/* Primary Action */}
             <LightBeamButton
-              href="https://calendly.com/hello-sajjadalam/30min"
+              href="https://calendly.com/hello-sanaullah/30min"
               target="_blank"
               rel="noopener noreferrer"
               size="lg"
