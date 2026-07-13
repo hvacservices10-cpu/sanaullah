@@ -1,0 +1,170 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Mona+Sans:wght@400;500;600;700;800&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0c0f14;
+  --bg2: #0f1115;
+  --card: #12151c;
+  --card2: #161b25;
+  --text: #e7eaf0;
+  --muted: #9aa3b2;
+  --accent: #d8fe00;
+  --accent2: #6ee7b7;
+  --border: #222736;
+  --border2: #2a3040;
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', 'Mona Sans', system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, var(--bg), var(--bg2));
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent); }
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Inter', 'Mona Sans', sans-serif;
+  font-weight: 800;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; }
+
+/* Utility */
+.accent { color: var(--accent); }
+.muted { color: var(--muted); }
+
+.section-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: rgba(216,254,0,0.08);
+  border: 1px solid rgba(216,254,0,0.2);
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  margin-bottom: 1rem;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 4vw, 48px);
+}
+
+section { padding: clamp(60px, 8vw, 110px) 0; }
+
+/* LightBeamButton — rotating gradient border */
+@property --gradient-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+@keyframes border-spin {
+  from { --gradient-angle: 0deg; }
+  to { --gradient-angle: 360deg; }
+}
+
+.light-beam-button {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: none;
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--text);
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  transition: background 0.25s, box-shadow 0.25s, transform 0.2s;
+  box-shadow: 0 0 20px -5px rgba(216, 254, 0, 0.25);
+  text-decoration: none;
+}
+
+.light-beam-button:hover {
+  background: var(--card2);
+  box-shadow: 0 0 25px -5px rgba(216, 254, 0, 0.4);
+  transform: scale(1.02);
+}
+
+.light-beam-button:active {
+  transform: scale(0.98);
+}
+
+.light-beam-button__content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.light-beam-button__border {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  border-radius: 999px;
+  padding: 1px;
+  background: var(--beam-gradient);
+  animation: border-spin 2s linear infinite;
+}
+
+.light-beam-button__inner {
+  position: absolute;
+  inset: 1px;
+  z-index: -10;
+  border-radius: 999px;
+  background: var(--card);
+  transition: background 0.25s;
+}
+
+.light-beam-button:hover .light-beam-button__inner {
+  background: var(--card2);
+}
+
+.light-beam-button__shine {
+  position: absolute;
+  inset: 0;
+  z-index: -10;
+  border-radius: 999px;
+  background: radial-gradient(circle at 50% 0%, rgba(216, 254, 0, 0.12) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+
+.light-beam-button:hover .light-beam-button__shine {
+  opacity: 1;
+}
+
+/* Noise texture overlay */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='400' height='400' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.5;
+}
