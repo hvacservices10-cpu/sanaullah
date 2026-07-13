@@ -192,9 +192,7 @@ export default function Hero() {
                 View Portfolio →
               </LightBeamButton>
               <LightBeamButton
-                href="https://calendly.com/hello-sanaullah/30min"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/appointment"
                 gradientColors={['#6ee7b7', '#d8fe00', '#6ee7b7']}
               >
                 Book Free Consultation

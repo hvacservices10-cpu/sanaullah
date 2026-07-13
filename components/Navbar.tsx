@@ -103,9 +103,7 @@ export default function Navbar() {
 
         {/* CTA Button */}
         <LightBeamButton
-          href="https://calendly.com/hello-sanaullah/30min"
-          target="_blank"
-          rel="noopener noreferrer"
+          href="/appointment"
           size="sm"
           className="desktop-nav"
         >
@@ -168,9 +166,7 @@ export default function Navbar() {
             ))}
             <li>
               <LightBeamButton
-                href="https://calendly.com/hello-sanaullah/30min"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/appointment"
                 size="sm"
               >
                 Book a Call
