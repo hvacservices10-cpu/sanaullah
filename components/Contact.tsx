@@ -155,16 +155,29 @@ export default function Contact() {
                 Let’s talk about your next website, SEO, or growth plan.
               </h3>
               <p style={{ color: 'var(--muted)', fontSize: '1rem', lineHeight: 1.8, marginBottom: '1.5rem' }}>
-                Choose a time that works for you and I’ll help you turn your ideas into a clear, high-impact plan.
+                Choose a time that works for you and I’ll help you turn your ideas into a clear, high-impact plan. Message me directly and we’ll set a time.
               </p>
-              <iframe
-                src="https://calendly.com/hello-sanaullah/30min?embed_type=Inline&hide_gdpr_banner=1"
-                title="Book a free consultation"
-                style={{ width: '100%', height: 700, border: '1px solid var(--border)', borderRadius: 16, background: '#fff' }}
-              />
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginTop: '1.5rem', alignItems: 'center', justifyContent: 'center' }}>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginBottom: '1.5rem', justifyContent: 'center' }}>
                 <a
-                  href="mailto:imdadpg@gmail.com"
+                  href="https://wa.me/923035759620?text=Hi%20Muhammad%2C%20I%20want%20to%20book%20a%20free%20consultation."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.6rem',
+                    padding: '1rem 1.5rem',
+                    background: 'var(--accent)',
+                    borderRadius: 999,
+                    color: '#000',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  📱 Book on WhatsApp
+                </a>
+                <a
+                  href="mailto:imdadpg@gmail.com?subject=Free%20Consultation%20Booking"
                   style={{
                     display: 'inline-flex',
                     alignItems: 'center',
@@ -179,14 +192,6 @@ export default function Contact() {
                   }}
                 >
                   Email Instead
-                </a>
-                <a
-                  href="https://calendly.com/hello-sanaullah/30min"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  style={{ fontSize: '0.85rem', color: 'var(--muted)' }}
-                >
-                  If the calendar doesn’t load, open it here →
                 </a>
               </div>
               <div style={{ display: 'grid', gap: '0.85rem', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', marginTop: '1.5rem' }}>
