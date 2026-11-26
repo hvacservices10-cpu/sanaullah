@@ -211,6 +211,12 @@ export default function Hero() {
                   </span>
                 </div>
               ))}
+              <a href="https://www.fiverr.com/s/DB86WNV" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.82rem', color: 'var(--muted)', textDecoration: 'none' }}>
+                Fiverr • <span style={{ color: '#1dbf73', fontWeight: 700 }}>View profile →</span>
+              </a>
+              <a href="https://www.upwork.com/freelancers/~01a8ce11673df96a83" target="_blank" rel="noopener noreferrer" style={{ fontSize: '0.82rem', color: 'var(--muted)', textDecoration: 'none' }}>
+                Upwork • <span style={{ color: '#6fda44', fontWeight: 700 }}>View profile →</span>
+              </a>
             </div>
           </div>
         </div>

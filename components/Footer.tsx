@@ -55,6 +55,7 @@ export default function Footer() {
             <a href="#about" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>About</a>
             <a href="#services" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Services</a>
             <a href="#portfolio" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Portfolio</a>
+            <a href="#blog" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Blog</a>
             <a href="#contact" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Contact</a>
           </div>
         </div>

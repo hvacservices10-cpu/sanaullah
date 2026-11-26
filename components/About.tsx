@@ -17,14 +17,6 @@ const experiences = [
     description:
       'Built and maintained client websites, ran Local SEO campaigns to improve Google Maps and local rankings, wrote SEO content, set up WordPress with Yoast and Rank Math, managed Facebook, Instagram and Google Ads campaigns, analyzed performance with Google Analytics and Search Console, built quality backlinks and fixed technical SEO issues.',
   },
-  {
-    period: 'Ongoing',
-    company: 'SEO & WordPress Trainer, APWA',
-    badge: 'Trainer',
-    badgeColor: '#0a66c2',
-    description:
-      'I teach SEO and WordPress — helping students learn real, practical skills they can use to get clients and grow online.',
-  },
 ];
 
 export default function About() {
@@ -111,6 +103,8 @@ export default function About() {
                 { label: 'Fiverr', href: 'https://www.fiverr.com/s/DB86WNV', icon: 'F' },
                 { label: 'Upwork', href: 'https://www.upwork.com/freelancers/~01a8ce11673df96a83?mp_source=share', icon: 'U' },
                 { label: 'Kwork', href: 'https://kwork.com/user/msanaullahseo', icon: 'Kw' },
+                { label: 'Facebook', href: 'https://www.facebook.com/expertsmakers', icon: 'f' },
+                { label: 'WhatsApp', href: 'https://wa.me/923413882028', icon: 'WA' },
               ].map((s) => (
                 <a
                   key={s.label}
