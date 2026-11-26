@@ -218,6 +218,13 @@ export default function Hero() {
                 Upwork • <span style={{ color: '#6fda44', fontWeight: 700 }}>View profile →</span>
               </a>
             </div>
+
+            {/* Direct contact line */}
+            <div style={{ marginTop: '1rem', fontSize: '0.85rem', color: 'var(--muted)' }}>
+              <a href="tel:+923413882028" style={{ color: 'var(--text)', fontWeight: 700, textDecoration: 'none' }}>📞 +92 341 3882028</a>
+              {' · '}
+              <a href="mailto:imdadpg@gmail.com" style={{ color: 'var(--accent)', fontWeight: 700, textDecoration: 'none' }}>✉️ imdadpg@gmail.com</a>
+            </div>
           </div>
         </div>
 

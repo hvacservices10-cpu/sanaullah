@@ -85,6 +85,56 @@ export default function Contact() {
                 ✉️ Email Me
               </a>
             </div>
+
+            {/* Direct contact details — phone numbers and Gmail in plain sight */}
+            <div style={{ marginTop: '2.5rem', display: 'flex', flexDirection: 'column', gap: '0.6rem', alignItems: 'center' }}>
+              <a href="tel:+923413882028" style={{ fontSize: '1rem', color: 'var(--text)', fontWeight: 700, textDecoration: 'none' }}>
+                📞 +92 341 3882028 (WhatsApp)
+              </a>
+              <a href="tel:+923035759620" style={{ fontSize: '1rem', color: 'var(--text)', fontWeight: 700, textDecoration: 'none' }}>
+                📞 +92 303 5759620
+              </a>
+              <a href="mailto:imdadpg@gmail.com" style={{ fontSize: '1rem', color: 'var(--accent)', fontWeight: 700, textDecoration: 'none' }}>
+                ✉️ imdadpg@gmail.com
+              </a>
+              <span style={{ fontSize: '0.85rem', color: 'var(--muted)', marginTop: '0.25rem' }}>
+                Multan, Punjab, Pakistan
+              </span>
+            </div>
+
+            {/* All social profiles in one place */}
+            <div style={{ marginTop: '2rem', display: 'flex', gap: '0.75rem', flexWrap: 'wrap', justifyContent: 'center' }}>
+              {[
+                { label: 'LinkedIn', href: 'https://www.linkedin.com/in/muhammadsanaullah02' },
+                { label: 'Fiverr', href: 'https://www.fiverr.com/s/DB86WNV' },
+                { label: 'Upwork', href: 'https://www.upwork.com/freelancers/~01a8ce11673df96a83' },
+                { label: 'Kwork', href: 'https://kwork.com/user/msanaullahseo' },
+                { label: 'Facebook', href: 'https://www.facebook.com/expertsmakers' },
+                { label: 'WhatsApp', href: 'https://wa.me/923413882028' },
+              ].map((s) => (
+                <a
+                  key={s.label}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{
+                    padding: '0.6rem 1.2rem',
+                    background: 'var(--card)',
+                    border: '1px solid var(--border)',
+                    borderRadius: 999,
+                    color: 'var(--text)',
+                    fontSize: '0.85rem',
+                    fontWeight: 600,
+                    textDecoration: 'none',
+                    transition: 'all 0.2s',
+                  }}
+                  onMouseEnter={(e) => { e.currentTarget.style.borderColor = 'var(--accent)'; }}
+                  onMouseLeave={(e) => { e.currentTarget.style.borderColor = 'var(--border)'; }}
+                >
+                  {s.label}
+                </a>
+              ))}
+            </div>
           </div>
         </div>
       </div>
