@@ -63,7 +63,7 @@ export default function Blog() {
             </p>
             <p style={{ marginTop: '1.25rem' }}>
               If you want your business to show up on Google and get more calls,{' '}
-              <a href="/appointment" style={{ color: 'var(--accent)', fontWeight: 700 }}>
+              <a href="/#book" style={{ color: 'var(--accent)', fontWeight: 700 }}>
                 book a free consultation
               </a>{' '}
               and let&apos;s talk about your website.
@@ -124,7 +124,7 @@ export default function Blog() {
               Local SEO takes a few months, but the result is simple: more calls from people near
               you, right when they need you. If you want your business to show up on Google Maps
               and get more local customers,{' '}
-              <a href="/appointment" style={{ color: 'var(--accent)', fontWeight: 700 }}>
+              <a href="/#book" style={{ color: 'var(--accent)', fontWeight: 700 }}>
                 book a free consultation
               </a>{' '}
               and let&apos;s talk about your business.
@@ -195,7 +195,7 @@ export default function Blog() {
               These five steps are simple, but most websites skip at least one of them. Fix all
               five, and your WordPress website will already be ahead of most competitors. If you
               want help with WordPress SEO for your website,{' '}
-              <a href="/appointment" style={{ color: 'var(--accent)', fontWeight: 700 }}>
+              <a href="/#book" style={{ color: 'var(--accent)', fontWeight: 700 }}>
                 book a free consultation
               </a>{' '}
               and let&apos;s talk.

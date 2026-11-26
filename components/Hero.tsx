@@ -191,7 +191,7 @@ export default function Hero() {
                 View Results →
               </LightBeamButton>
               <LightBeamButton
-                href="/appointment"
+                href="/#book"
                 gradientColors={['#6ee7b7', '#d8fe00', '#6ee7b7']}
               >
                 Book Free Consultation

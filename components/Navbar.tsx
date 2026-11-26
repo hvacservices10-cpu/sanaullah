@@ -103,7 +103,7 @@ export default function Navbar() {
 
         {/* CTA Button */}
         <LightBeamButton
-          href="/appointment"
+          href="/#book"
           size="sm"
           className="desktop-nav"
         >
@@ -166,7 +166,7 @@ export default function Navbar() {
             ))}
             <li>
               <LightBeamButton
-                href="/appointment"
+                href="/#book"
                 size="sm"
               >
                 Book a Call

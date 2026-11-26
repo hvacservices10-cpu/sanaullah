@@ -36,7 +36,7 @@ export default function Contact() {
           <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem', alignItems: 'center' }}>
             {/* Primary Action */}
             <LightBeamButton
-              href="/appointment"
+              href="/#book"
               size="lg"
             >
               Book Free Consultation →
@@ -134,6 +134,78 @@ export default function Contact() {
                   {s.label}
                 </a>
               ))}
+            </div>
+
+            {/* Book a consultation — right here on this page */}
+            <div
+              id="book"
+              style={{
+                marginTop: '3.5rem',
+                width: '100%',
+                background: 'var(--card)',
+                border: '1px solid var(--border)',
+                borderRadius: 24,
+                padding: 'clamp(1.5rem, 4vw, 2.5rem)',
+                boxShadow: '0 20px 60px rgba(0,0,0,0.25)',
+                textAlign: 'left',
+              }}
+            >
+              <span className="section-tag">Book an Appointment</span>
+              <h3 style={{ fontSize: 'clamp(1.6rem, 3vw, 2.2rem)', fontWeight: 900, lineHeight: 1.15, margin: '1rem 0' }}>
+                Let’s talk about your next website, SEO, or growth plan.
+              </h3>
+              <p style={{ color: 'var(--muted)', fontSize: '1rem', lineHeight: 1.8, marginBottom: '1.5rem' }}>
+                Choose a time that works for you and I’ll help you turn your ideas into a clear, high-impact plan.
+              </p>
+              <iframe
+                src="https://calendly.com/hello-sanaullah/30min?embed_type=Inline&hide_gdpr_banner=1"
+                title="Book a free consultation"
+                style={{ width: '100%', height: 700, border: '1px solid var(--border)', borderRadius: 16, background: '#fff' }}
+              />
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', marginTop: '1.5rem', alignItems: 'center', justifyContent: 'center' }}>
+                <a
+                  href="mailto:imdadpg@gmail.com"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    padding: '1rem 1.5rem',
+                    background: 'transparent',
+                    border: '1px solid var(--border)',
+                    borderRadius: 999,
+                    color: 'var(--text)',
+                    fontWeight: 700,
+                    textDecoration: 'none',
+                  }}
+                >
+                  Email Instead
+                </a>
+                <a
+                  href="https://calendly.com/hello-sanaullah/30min"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ fontSize: '0.85rem', color: 'var(--muted)' }}
+                >
+                  If the calendar doesn’t load, open it here →
+                </a>
+              </div>
+              <div style={{ display: 'grid', gap: '0.85rem', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', marginTop: '1.5rem' }}>
+                {['30-minute discovery call', 'Project planning and strategy', 'WordPress, SEO, and growth support'].map((item) => (
+                  <div
+                    key={item}
+                    style={{
+                      padding: '1rem 1.1rem',
+                      borderRadius: 16,
+                      border: '1px solid rgba(216,254,0,0.16)',
+                      background: 'rgba(216,254,0,0.04)',
+                      color: 'var(--muted)',
+                      fontSize: '0.9rem',
+                    }}
+                  >
+                    {item}
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
         </div>
