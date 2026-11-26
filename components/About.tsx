@@ -60,7 +60,7 @@ export default function About() {
             {/* Contact info cards */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '2rem' }}>
               {[
-                { icon: '📱', label: 'WhatsApp', value: '+92 341 3882028', href: 'https://wa.me/923413882028' },
+                { icon: '📱', label: 'WhatsApp', value: '+92 303 5759620', href: 'https://wa.me/923035759620' },
                 { icon: '✉️', label: 'Email', value: 'imdadpg@gmail.com', href: 'mailto:imdadpg@gmail.com' },
               ].map((item) => (
                 <a
@@ -104,7 +104,7 @@ export default function About() {
                 { label: 'Upwork', href: 'https://www.upwork.com/freelancers/~01a8ce11673df96a83?mp_source=share', icon: 'U' },
                 { label: 'Kwork', href: 'https://kwork.com/user/msanaullahseo', icon: 'Kw' },
                 { label: 'Facebook', href: 'https://www.facebook.com/expertsmakers', icon: 'f' },
-                { label: 'WhatsApp', href: 'https://wa.me/923413882028', icon: 'WA' },
+                { label: 'WhatsApp', href: 'https://wa.me/923035759620', icon: 'WA' },
               ].map((s) => (
                 <a
                   key={s.label}

@@ -45,7 +45,7 @@ export default function Contact() {
             {/* Direct Contact options */}
             <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap', justifyContent: 'center' }}>
               <a
-                href="https://wa.me/923413882028"
+                href="https://wa.me/923035759620"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -88,11 +88,11 @@ export default function Contact() {
 
             {/* Direct contact details — phone numbers and Gmail in plain sight */}
             <div style={{ marginTop: '2.5rem', display: 'flex', flexDirection: 'column', gap: '0.6rem', alignItems: 'center' }}>
-              <a href="tel:+923413882028" style={{ fontSize: '1rem', color: 'var(--text)', fontWeight: 700, textDecoration: 'none' }}>
-                📞 +92 341 3882028 (WhatsApp)
-              </a>
               <a href="tel:+923035759620" style={{ fontSize: '1rem', color: 'var(--text)', fontWeight: 700, textDecoration: 'none' }}>
-                📞 +92 303 5759620
+                📞 +92 303 5759620 (WhatsApp)
+              </a>
+              <a href="tel:+923413882028" style={{ fontSize: '1rem', color: 'var(--text)', fontWeight: 700, textDecoration: 'none' }}>
+                📞 +92 341 3882028
               </a>
               <a href="mailto:imdadpg@gmail.com" style={{ fontSize: '1rem', color: 'var(--accent)', fontWeight: 700, textDecoration: 'none' }}>
                 ✉️ imdadpg@gmail.com
@@ -110,7 +110,7 @@ export default function Contact() {
                 { label: 'Upwork', href: 'https://www.upwork.com/freelancers/~01a8ce11673df96a83' },
                 { label: 'Kwork', href: 'https://kwork.com/user/msanaullahseo' },
                 { label: 'Facebook', href: 'https://www.facebook.com/expertsmakers' },
-                { label: 'WhatsApp', href: 'https://wa.me/923413882028' },
+                { label: 'WhatsApp', href: 'https://wa.me/923035759620' },
               ].map((s) => (
                 <a
                   key={s.label}
