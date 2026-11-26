@@ -2,20 +2,28 @@
 
 const experiences = [
   {
-    period: 'Nov 2019 — Currently',
-    company: 'Fiverr',
-    badge: 'Top Rated Seller',
-    badgeColor: '#1dbf73',
+    period: 'Aug 2022 — Present',
+    company: 'CEO, Experts Makers It Solutions',
+    badge: 'Multan, Pakistan',
+    badgeColor: '#d8fe00',
     description:
-      'Top Rated Seller on Fiverr with 600+ successfully completed projects across multiple gigs, including WordPress development, SEO, video editing, and 2D architecture. Recognized for delivering high-quality results and building long-term client relationships.',
+      'I lead SEO and WordPress projects for clients in Pakistan and abroad — on-page and off-page SEO, local SEO, guest posting and backlink building, WordPress development, and content strategy — focused on measurable growth: more visibility, traffic, and leads.',
   },
   {
-    period: 'Nov 2019 — Currently',
-    company: 'Upwork',
-    badge: '100% Job Success',
-    badgeColor: '#6fda44',
+    period: 'Mar 2021 — Jul 2026',
+    company: 'SEO Specialist, Experts Makers It Solutions',
+    badge: 'Multan, Pakistan',
+    badgeColor: '#6ee7b7',
     description:
-      'Top Rated on Upwork with 100% Job Success, successfully delivering projects worldwide in WordPress development, SEO, bug fixing, and website optimization. Recognized for strong communication, client satisfaction, and providing high-quality solutions.',
+      'Built and maintained client websites, ran Local SEO campaigns to improve Google Maps and local rankings, wrote SEO content, set up WordPress with Yoast and Rank Math, managed Facebook, Instagram and Google Ads campaigns, analyzed performance with Google Analytics and Search Console, built quality backlinks and fixed technical SEO issues.',
+  },
+  {
+    period: 'Ongoing',
+    company: 'SEO & WordPress Trainer, APWA',
+    badge: 'Trainer',
+    badgeColor: '#0a66c2',
+    description:
+      'I teach SEO and WordPress — helping students learn real, practical skills they can use to get clients and grow online.',
   },
 ];
 
@@ -44,23 +52,24 @@ export default function About() {
                 lineHeight: 1.15,
               }}
             >
-              Get in Touch
+              I help businesses
               <br />
-              <span style={{ color: 'var(--muted)', fontWeight: 400, fontSize: '0.7em' }}>
-                sunnymalikk5@gmail.com
-              </span>
+              get found on Google
             </h2>
             <p style={{ color: 'var(--muted)', lineHeight: 1.8, fontSize: '1rem', marginBottom: '1.5rem' }}>
-              I specialize in designing and developing modern, responsive websites while providing SEO
-              and digital marketing strategies to grow online presence. My approach combines creativity,
-              technical expertise, and data-driven methods to deliver impactful results for businesses worldwide.
+              I am an SEO Expert and CEO of Experts Makers It Solutions in Multan, Pakistan.
+              For 5+ years I have helped businesses grow with SEO, WordPress and Local SEO —
+              more visibility on Google, more calls, more customers.
+            </p>
+            <p style={{ color: 'var(--muted)', lineHeight: 1.8, fontSize: '0.95rem', marginBottom: '1.5rem' }}>
+              Based in Multan, Punjab, Pakistan · Working with clients worldwide
             </p>
 
             {/* Contact info cards */}
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '2rem' }}>
               {[
-                { icon: '📱', label: 'WhatsApp', value: '+92 308 6952503', href: 'https://wa.me/+923086952503' },
-                { icon: '✉️', label: 'Email', value: 'sunnymalikk5@gmail.com', href: 'mailto:sunnymalikk5@gmail.com' },
+                { icon: '📱', label: 'WhatsApp', value: '+92 341 3882028', href: 'https://wa.me/923413882028' },
+                { icon: '✉️', label: 'Email', value: 'imdadpg@gmail.com', href: 'mailto:imdadpg@gmail.com' },
               ].map((item) => (
                 <a
                   key={item.label}
@@ -144,7 +153,7 @@ export default function About() {
           <div>
             <span className="section-tag">Experience</span>
             <h2 style={{ fontSize: 'clamp(1.5rem, 2.5vw, 2.2rem)', fontWeight: 900, marginBottom: '2rem' }}>
-              Freelance Platforms
+              Work Experience
             </h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
               {experiences.map((exp) => (

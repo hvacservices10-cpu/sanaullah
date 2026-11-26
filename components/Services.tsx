@@ -1,32 +1,48 @@
 'use client';
 
+// Services exactly as listed on LinkedIn:
+// SEO, Web Development, Web Design, Digital Marketing, Content Strategy, Blogging.
 const services = [
   {
-    icon: '✦',
-    title: 'Website Design',
-    description: 'Crafting modern, responsive, and visually stunning websites that deliver a seamless user experience and reflect your brand\'s identity.',
-    tags: ['WordPress Design', 'Custom Layouts', 'Responsive Design', 'UI/UX'],
-    highlighted: null,
+    icon: '🔍',
+    title: 'SEO',
+    description: 'On-page, off-page, local and technical SEO that moves your website up on Google and brings more clicks, calls and customers.',
+    tags: ['On-Page SEO', 'Off-Page SEO', 'Local SEO', 'Keyword Research', 'Link Building'],
+    highlighted: 'Local SEO',
   },
   {
     icon: '✏️',
     title: 'Web Development',
-    description: 'Building powerful, scalable, and secure websites tailored to your business goals with clean code and optimized performance.',
-    tags: ['WordPress Development', 'E-Commerce', 'Website Migration', 'Custom Solutions'],
-    highlighted: 'WordPress Development',
+    description: 'Fast, responsive WordPress websites built clean and ready for SEO from day one.',
+    tags: ['WordPress', 'Yoast SEO', 'Rank Math', 'HTML'],
+    highlighted: 'WordPress',
   },
   {
-    icon: '📦',
-    title: 'SEO Service',
-    description: 'Improving your website\'s visibility on search engines with proven strategies that drive organic traffic and increase rankings.',
-    tags: ['On-Page SEO', 'AI SEO', 'Off-Page SEO', 'Technical SEO', 'Keyword Research'],
-    highlighted: 'AI SEO',
+    icon: '✦',
+    title: 'Web Design',
+    description: 'Modern, clean website designs that look good and turn visitors into customers.',
+    tags: ['WordPress Design', 'Responsive Design'],
+    highlighted: null,
   },
   {
     icon: '🚀',
     title: 'Digital Marketing',
-    description: 'Helping businesses grow online through smart marketing strategies that boost brand awareness, engagement, and conversions.',
-    tags: ['Social Media Marketing', 'PPC Advertising', 'Content Marketing', 'Email Campaigns'],
+    description: 'Google Ads and social media campaigns that bring real leads, not just clicks.',
+    tags: ['Google Ads', 'Facebook Ads', 'Instagram Ads'],
+    highlighted: 'Google Ads',
+  },
+  {
+    icon: '📝',
+    title: 'Content Strategy',
+    description: 'Content plans built on keyword research that help your website rank and your brand grow.',
+    tags: ['Content Writing', 'Article Writing', 'Keyword Research'],
+    highlighted: null,
+  },
+  {
+    icon: '📖',
+    title: 'Blogging',
+    description: 'SEO-friendly blog posts and articles that bring steady organic traffic.',
+    tags: ['Article Writing', 'Content Writing', 'SEO Content'],
     highlighted: null,
   },
 ];
@@ -47,8 +63,11 @@ export default function Services() {
         <div style={{ marginBottom: '3.5rem' }}>
           <span className="section-tag">What I Do</span>
           <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 900, maxWidth: 500 }}>
-            Website Design, Development &amp; SEO Services
+            SEO, WordPress &amp; Digital Marketing Services
           </h2>
+          <p style={{ color: 'var(--muted)', fontSize: '0.95rem', lineHeight: 1.7, marginTop: '1rem' }}>
+            Starting at $10/hr · Rated 5.0/5 (2 reviews) · Remote or in person (Multan)
+          </p>
         </div>
 
         {/* Services Grid */}

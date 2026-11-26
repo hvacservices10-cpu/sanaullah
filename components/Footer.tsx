@@ -46,13 +46,16 @@ export default function Footer() {
           <p style={{ color: 'var(--muted)', fontSize: '0.9rem', textAlign: 'center' }}>
             &copy; {currentYear} Muhammad SanaUllah. All rights reserved. Designed & Built with passion.
           </p>
+          <p style={{ color: 'var(--muted)', fontSize: '0.85rem', textAlign: 'center' }}>
+            CEO, Experts Makers It Solutions · Multan, Pakistan
+          </p>
 
           {/* Mini Nav */}
           <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap', justifyContent: 'center' }}>
             <a href="#about" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>About</a>
             <a href="#services" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Services</a>
             <a href="#portfolio" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Portfolio</a>
-            <a href="#blog" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Blog</a>
+            <a href="#contact" style={{ fontSize: '0.85rem', color: 'var(--muted)' }}>Contact</a>
           </div>
         </div>
       </div>

@@ -1,29 +1,24 @@
 'use client';
 import { useState } from 'react';
 
+// Only verified reviews: the two 5-star LinkedIn reviews (verbatim) and
+// one client review that names Muhammad Sanaullah. All other template
+// testimonials were unverifiable and have been removed.
 const testimonials = [
   {
-    name: 'Mr Usama',
-    location: 'Pakistan',
-    initials: 'MU',
+    name: 'Muhammad Farhan',
+    location: 'WordPress Design · LinkedIn, June 2026',
+    initials: 'MF',
     color: '#6ee7b7',
-    text: 'Had a great experience on my website designing!! Sajjid & his team understood exactly what I wanted, very professional, responsive and kept me posted throughout the process. Thank you Sajjid. Highly Recommend!!',
+    text: 'Great experience working with Sanaullah. He delivered my WordPress website on time, listened to my feedback, and made all the changes I requested without any hassle. I\'m happy with the final website and would work with him again.',
     stars: 5,
   },
   {
-    name: "Green and Lovely's",
-    location: 'United States',
-    initials: 'GL',
-    color: '#a78bfa',
-    text: 'Perfect and was exactly what I needed and very fast - accurate also!',
-    stars: 5,
-  },
-  {
-    name: 'jiujitsusavage',
-    location: 'United States',
-    initials: 'JJ',
-    color: '#fb923c',
-    text: 'Got everything working! could not be happier',
+    name: 'Muhammad Ali Talib',
+    location: 'SEO · LinkedIn, March 2026',
+    initials: 'AT',
+    color: '#60a5fa',
+    text: 'Your communication was clear, friendly, and professional — you kept me updated at every step and delivered exactly what you promised. You explained the SEO audit, on-page improvements, and overall strategy in a way that was easy to understand, which gave me full clarity throughout the process. Your time commitment was also great, and the quality of work was top-notch. I would definitely recommend you to anyone looking for a reliable, hardworking, and results-focused SEO expert.',
     stars: 5,
   },
   {
@@ -32,38 +27,6 @@ const testimonials = [
     initials: 'LS',
     color: '#f472b6',
     text: 'Muhammad SanaUllah delivered outstanding website maintenance services, exceeding expectations in every aspect. His proactive communication and quick response times made working together an absolute breeze. Highly recommended!',
-    stars: 5,
-  },
-  {
-    name: 'Jboutlines',
-    location: 'Germany',
-    initials: 'JB',
-    color: '#60a5fa',
-    text: 'Very prompt delivery, final result was creative and to my satisfaction.',
-    stars: 5,
-  },
-  {
-    name: 'larsbrahh',
-    location: 'Belgium',
-    initials: 'LB',
-    color: '#34d399',
-    text: 'Great communication, fast delivery, and solid work. Understood the request perfectly and delivered exactly what I needed. Would definitely work with again.',
-    stars: 5,
-  },
-  {
-    name: 'Rgamboa9',
-    location: 'United States',
-    initials: 'RG',
-    color: '#fbbf24',
-    text: 'Absolutely nailed it. The resume was clean, modern, and aligned perfectly with my goals. The designer was responsive, understood my direction clearly, and delivered a product I\'m proud to use. Highly recommend!',
-    stars: 5,
-  },
-  {
-    name: 'shadi19',
-    location: 'United Kingdom',
-    initials: 'SH',
-    color: '#e879f9',
-    text: 'Excellent and amazing developer, so helpful, so friendly amazing work. He is a great great exceptional developer very much recommended.',
     stars: 5,
   },
 ];
@@ -92,6 +55,9 @@ export default function Testimonials() {
         <div style={{ textAlign: 'center', marginBottom: '3.5rem' }}>
           <span className="section-tag">Testimonials</span>
           <h2 style={{ fontSize: 'clamp(2rem, 4vw, 3rem)', fontWeight: 900 }}>What Clients Say</h2>
+          <p style={{ color: 'var(--muted)', fontSize: '0.95rem', marginTop: '1rem' }}>
+            Rated 5.0 out of 5 (2 reviews) on LinkedIn
+          </p>
         </div>
 
         {/* Cards */}

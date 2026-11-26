@@ -45,7 +45,7 @@ export default function Contact() {
             {/* Direct Contact options */}
             <div style={{ display: 'flex', gap: '1rem', marginTop: '1.5rem', flexWrap: 'wrap', justifyContent: 'center' }}>
               <a
-                href="https://wa.me/+923086952503"
+                href="https://wa.me/923413882028"
                 target="_blank"
                 rel="noopener noreferrer"
                 style={{
@@ -66,7 +66,7 @@ export default function Contact() {
                 📱 WhatsApp
               </a>
               <a
-                href="mailto:sunnymalikk5@gmail.com"
+                href="mailto:imdadpg@gmail.com"
                 style={{
                   display: 'flex',
                   alignItems: 'center',

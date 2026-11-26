@@ -2,17 +2,17 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Muhammad SanaUllah – WordPress Developer & SEO Expert',
+  title: 'Muhammad Sanaullah – SEO Expert & WordPress Developer',
   description:
-    'I specialize in designing and developing modern, responsive websites while providing SEO and digital marketing strategies to grow online presence.',
-  keywords: 'WordPress developer, SEO expert, web design, digital marketing, Muhammad SanaUllah',
-  authors: [{ name: 'Muhammad SanaUllah' }],
+    'SEO Expert & CEO at Experts Makers It Solutions. I help businesses grow with SEO, WordPress & Local SEO — 5+ years, 16.5K+ clicks and 1.61M impressions in 6 months of client SEO work.',
+  keywords: 'SEO expert, WordPress developer, local SEO, digital marketing, Muhammad Sanaullah, Experts Makers',
+  authors: [{ name: 'Muhammad Sanaullah' }],
   openGraph: {
-    title: 'Muhammad SanaUllah – WordPress Developer & SEO Expert',
+    title: 'Muhammad Sanaullah – SEO Expert & WordPress Developer',
     description:
-      'I specialize in designing and developing modern, responsive websites while providing SEO and digital marketing strategies to grow online presence.',
-    url: 'https://sunnymalikk5.com',
-    siteName: 'Muhammad SanaUllah',
+      'SEO Expert & CEO at Experts Makers It Solutions. I help businesses grow with SEO, WordPress & Local SEO — 5+ years, 16.5K+ clicks and 1.61M impressions in 6 months of client SEO work.',
+    url: 'https://sanaullah-one.vercel.app/',
+    siteName: 'Muhammad Sanaullah',
     type: 'website',
   },
 };
@@ -33,4 +33,3 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     </html>
   );
 }
-

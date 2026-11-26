@@ -4,13 +4,13 @@ import ParallaxStars from './ParallaxStars';
 import LightBeamButton from './LightBeamButton';
 
 const stats = [
-  { value: 6, suffix: '+', label: 'Years of Experience' },
-  { value: 500, suffix: '+', label: 'Projects Completed' },
-  { value: 800, suffix: '+', label: 'Happy Clients' },
-  { value: 5, suffix: '', label: 'Awards Won' },
+  { value: 5, suffix: '+', label: 'Years of Experience', decimals: 0 },
+  { value: 6, suffix: '', label: 'SEO Projects', decimals: 0 },
+  { value: 16.5, suffix: 'K+', label: 'Clicks in 6 Months', decimals: 1 },
+  { value: 5.0, suffix: '/5', label: 'Client Rating (2 reviews)', decimals: 1 },
 ];
 
-function useCountUp(target: number, duration = 2000, start = false) {
+function useCountUp(target: number, duration = 2000, start = false, decimals = 0) {
   const [count, setCount] = useState(0);
   useEffect(() => {
     if (!start) return;
@@ -18,18 +18,18 @@ function useCountUp(target: number, duration = 2000, start = false) {
     const step = (timestamp: number) => {
       if (!startTime) startTime = timestamp;
       const progress = Math.min((timestamp - startTime) / duration, 1);
-      setCount(Math.floor(progress * target));
+      setCount(progress * target);
       if (progress < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
   }, [target, duration, start]);
-  return count;
+  return decimals > 0 ? count.toFixed(decimals) : Math.floor(count);
 }
 
-function StatCard({ value, suffix, label }: { value: number; suffix: string; label: string }) {
+function StatCard({ value, suffix, label, decimals }: { value: number; suffix: string; label: string; decimals: number }) {
   const [visible, setVisible] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
-  const count = useCountUp(value, 1800, visible);
+  const count = useCountUp(value, 1800, visible, decimals);
 
   useEffect(() => {
     const obs = new IntersectionObserver(([e]) => { if (e.isIntersecting) setVisible(true); }, { threshold: 0.3 });
@@ -168,7 +168,7 @@ export default function Hero() {
                 letterSpacing: '0.02em',
               }}
             >
-              WordPress Developer &amp; SEO Expert
+              SEO Expert &amp; WordPress Developer
             </p>
 
             {/* Description */}
@@ -181,15 +181,14 @@ export default function Hero() {
                 marginBottom: '1.5rem',
               }}
             >
-              I specialize in designing and developing modern, responsive websites
-              while providing SEO and digital marketing strategies to grow your
-              online presence.
+              I help businesses get found on Google with SEO, WordPress &amp; Local SEO —
+              more visibility, more calls, more customers.
             </p>
 
             {/* CTAs */}
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
               <LightBeamButton href="#portfolio">
-                View Portfolio →
+                View Results →
               </LightBeamButton>
               <LightBeamButton
                 href="/appointment"
@@ -202,8 +201,8 @@ export default function Hero() {
             {/* Social proof */}
             <div style={{ marginTop: '1.5rem', display: 'flex', alignItems: 'center', gap: '1.5rem', flexWrap: 'wrap' }}>
               {[
-                { platform: 'Fiverr', badge: 'Top Rated', color: '#1dbf73' },
-                { platform: 'Upwork', badge: '100% JSS', color: '#6fda44' },
+                { platform: 'LinkedIn', badge: '5.0/5 (2 reviews)', color: '#0a66c2' },
+                { platform: 'Experts Makers', badge: 'CEO since 2022', color: '#d8fe00' },
               ].map((p) => (
                 <div key={p.platform} style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                   <span style={{ width: 8, height: 8, borderRadius: '50%', background: p.color, display: 'inline-block' }} />

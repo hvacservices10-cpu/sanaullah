@@ -71,7 +71,7 @@ export default function AppointmentPage() {
               Schedule a Call
             </LightBeamButton>
             <a
-              href="mailto:sunnymalikk5@gmail.com"
+              href="mailto:imdadpg@gmail.com"
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
